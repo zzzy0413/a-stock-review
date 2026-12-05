@@ -1,0 +1,4 @@
+interface:
+  display_name: "A 股短线复盘"
+  short_description: "根据真实行情、题材资金与公告生成十模块离线日复盘和周复盘"
+  default_prompt: "用 $a-stock-review 做最近一个完整交易周的短线复盘，输出可离线阅读的 HTML 和证据附件。"

@@ -1,0 +1,9 @@
+A 股短线复盘 Skill / a-stock-review
+
+本包内 references/upstream/a-stock-data/ 收录 Simon Lin 的 a-stock-data v3.10.0。
+上游项目：https://github.com/simonlin1212/a-stock-data
+版权和 Apache License 2.0 见该目录内 LICENSE 与来源说明。
+原取数手册 SKILL.md 在本包中作为 data-toolkit.md 引用。
+
+本包新增的复盘工作流、说明、模板与脚本由本次打包整理提供。
+上游许可适用于其自身材料。新增内容采用何种许可证，由仓库发布者决定。
